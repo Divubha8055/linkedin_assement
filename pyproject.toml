@@ -1,0 +1,44 @@
+[tool.poetry]
+name = "test"
+version = "0.1.0"
+description = ""
+authors = ["Divyrajsinh <divyarajsinh@acid-tech.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+boto3 = "*"
+pymssql = "2.2.7"
+requests = "*"
+httpx = "*"
+more-itertools = "*"
+jaraco-functools = "*"
+jaraco-stream = "*"
+jaraco-collections = "*"
+tempora = "*"
+importlib-metadata = "*"
+jaraco-itertools = "*"
+pymysql = "*"
+regex = "*"
+python-json-logger = "*"
+prometheus_client = "*"
+cachetools = "*"
+diskcache = "*"
+selenium = "*"
+webdriver-manager = "*"
+pyotp = "*"
+psutil = "*"
+parsel = "*"
+lock = "*"
+deathbycaptcha = "*"
+pillow = "*"
+tornado = "*"
+undetected-chromedriver = "*"
+
+
+
+[tool.poetry.group.dev.dependencies]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

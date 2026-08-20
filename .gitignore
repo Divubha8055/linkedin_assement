@@ -1,0 +1,33 @@
+# Editors
+.vscode
+
+# Cache
+__pycache__
+.mypy_cache
+
+# Logs
+/logs
+*.log
+
+# Local docker compose
+/proxy_extension.zip
+
+# Posts' database
+data.sqlite
+
+# Docker keys
+secret
+public
+cookies.dump
+
+# ENVs
+.docker.env
+.env
+
+# Deploy and build scripts
+deploy.sh
+
+# /data
+/bot_chrome_profile
+/browser_profile
+/bot_session_data
